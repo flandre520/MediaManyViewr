@@ -4,7 +4,14 @@
 
 MediaManyViewr 是一款本地图片和视频浏览器。把文件夹拖进窗口，就能在同一个瀑布流里浏览子目录中的图片、动图和视频。卡片按原始宽高比排列，可同时预览多个视频。
 
-当前 Windows 应用的窗口和安装包使用 **ImageManyViewr** 这个名称。
+## 下载与安装
+
+打开 [GitHub Releases](https://github.com/flandre520/MediaManyViewr/releases/latest)，在 Assets 中选择 Windows x64 版本。
+
+- **直接运行**：下载 `MediaManyViewr.exe`，双击启动。
+- **安装到电脑**：下载文件名以 `-setup.exe` 结尾的安装包，按向导安装。
+
+运行应用需要 Microsoft Edge WebView2 Runtime。
 
 ## 使用方法
 
@@ -59,7 +66,7 @@ npm run tauri -- dev
 | `cargo test --manifest-path src-tauri/Cargo.toml --lib` | 测试媒体分类与动图识别 |
 | `npm run tauri -- build` | 构建桌面应用和安装包 |
 
-默认 Windows 构建生成的可执行文件位于 `src-tauri/target/release/tauri-app.exe`，安装包位于 `src-tauri/target/release/bundle/`。
+默认 Windows 构建生成的可执行文件位于 `src-tauri/target/release/MediaManyViewr.exe`，安装包位于 `src-tauri/target/release/bundle/`。
 
 ## 代码导航
 
