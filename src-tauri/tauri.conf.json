@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "MediaManyViewr",
-  "mainBinaryName": "MediaManyViewr",
-  "version": "0.1.0",
+  "productName": "RuriMediaViewr",
+  "mainBinaryName": "RuriMediaViewr",
+  "version": "0.1.1",
   "identifier": "com.imagemanyviewer.app",
   "build": {
     "beforeDevCommand": "npm run dev",
@@ -14,7 +14,7 @@
     "withGlobalTauri": true,
     "windows": [
       {
-        "title": "MediaManyViewr",
+        "title": "RuriMediaViewr",
         "decorations": false,
         "shadow": false,
         "width": 1200,
